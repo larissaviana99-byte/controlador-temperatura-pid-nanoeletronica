@@ -1,0 +1,1 @@
+Gain-scheduled PID temperature controller (CHR tuning) for electrical characterization probes in nanoelectronics, from 300 to 580 K. ESP32 firmware (MAX31865, MCP4725, ADS1115) and Python/PySide6 supervisory interface. Master's thesis – Centro Universitário FEI.
